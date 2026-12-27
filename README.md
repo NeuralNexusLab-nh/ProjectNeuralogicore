@@ -1,4 +1,4 @@
-# Project Neuralogic
+# Project Neuralogicore (aka. Project Neuralogic)
 
 **Understanding consciousness and exploring its continuity beyond biological limitations.**
 
@@ -6,6 +6,8 @@ English | [繁體中文](./README-zh.md)
 
 ![License](https://img.shields.io/badge/License-CC_BY--NC--SA_4.0-blue)
 ![Research](https://img.shields.io/badge/Research-Consciousness-purple)
+
+> Before p1.1 the project's name is "Project Neuralogic", after p1.1 the name is "Project Neuralogicore"
 
 ## About
 
