@@ -7,6 +7,9 @@
 ![License](https://img.shields.io/badge/License-CC_BY--NC--SA_4.0-blue)
 ![Research](https://img.shields.io/badge/Research-Consciousness-purple)
 
+> Before p1.1 the project's name is "Project Neuralogic", after p1.1 the name is "Project Neuralogicore"
+
+
 ## 關於研究計畫
 
 Project Neuralogic 是由 NeuralNexusLab 發起、隸屬於 NXLabTW 的獨立跨領域研究計畫。
