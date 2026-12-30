@@ -1,4 +1,4 @@
-# Project Neuralogic
+# Project Neuralogicore
 
 **理解主觀意識，探索其超越生物限制而延續的可能性。**
 
@@ -7,12 +7,11 @@
 ![License](https://img.shields.io/badge/License-CC_BY--NC--SA_4.0-blue)
 ![Research](https://img.shields.io/badge/Research-Consciousness-purple)
 
-> Before p1.1 the project's name is "Project Neuralogic", after p1.1 the name is "Project Neuralogicore"
-
+> P1.1 發表後，研究計畫從 Project Neuralogic 更名為 Project Neuralogicore。
 
 ## 關於研究計畫
 
-Project Neuralogic 是由 NeuralNexusLab 發起、隸屬於 NXLabTW 的獨立跨領域研究計畫。
+Project Neuralogicore 是由 NeuralNexusLab 發起、隸屬於 NXLabTW 的獨立跨領域研究計畫。
 
 本計畫透過神經科學、認知科學、心智哲學、理論推導及計算研究，探討主觀意識的本質、形成條件、功能與延續性。
 
@@ -40,7 +39,7 @@ Project Neuralogic 是由 NeuralNexusLab 發起、隸屬於 NXLabTW 的獨立跨
 
 ## 研究目標
 
-Project Neuralogic 致力於探討以下基本問題：
+Project Neuralogicore 致力於探討以下基本問題：
 
 - 主觀意識究竟是什麼？
 - 意識如何形成，又為何形成？
@@ -114,7 +113,7 @@ p[number]-[classification].md
 
 ## 研究方法
 
-Project Neuralogic 採用以下研究方法：
+Project Neuralogicore 採用以下研究方法：
 
 - 理論分析與邏輯推導。
 - 科學文獻回顧。
@@ -141,7 +140,7 @@ Project Neuralogic 採用以下研究方法：
 
 ## 研究倫理
 
-Project Neuralogic 尊重個體的生命、福祉、尊嚴及自主權。
+Project Neuralogicore 尊重個體的生命、福祉、尊嚴及自主權。
 
 所有研究均須遵守適用法律及研究倫理規範。
 
@@ -155,7 +154,7 @@ Project Neuralogic 尊重個體的生命、福祉、尊嚴及自主權。
 
 | 項目 | 資訊 |
 |---|---|
-| 研究計畫 | Project Neuralogic |
+| 研究計畫 | Project Neuralogicore |
 | 作者 | NeuralNexusLab |
 | 組織 | NXLabTW |
 | 研究類型 | 獨立跨領域研究 |
@@ -173,6 +172,6 @@ Copyright © 2026 NXLabTW.
 
 ---
 
-**Project Neuralogic · NXLabTW**
+**Project Neuralogicore · NXLabTW**
 
 *理解意識，探索意識延續的可能性。*

@@ -1,4 +1,4 @@
-# Project Neuralogicore (aka. Project Neuralogic)
+# Project Neuralogicore
 
 **Understanding consciousness and exploring its continuity beyond biological limitations.**
 
@@ -7,11 +7,11 @@ English | [繁體中文](./README-zh.md)
 ![License](https://img.shields.io/badge/License-CC_BY--NC--SA_4.0-blue)
 ![Research](https://img.shields.io/badge/Research-Consciousness-purple)
 
-> Before p1.1 the project's name is "Project Neuralogic", after p1.1 the name is "Project Neuralogicore"
+> After P1.1, the project was renamed from Project Neuralogic to Project Neuralogicore.
 
 ## About
 
-Project Neuralogic is an independent interdisciplinary research project initiated by NeuralNexusLab under NXLabTW.
+Project Neuralogicore is an independent interdisciplinary research project initiated by NeuralNexusLab under NXLabTW.
 
 The project investigates the nature, formation, functions, and continuity of subjective consciousness through neuroscience, cognitive science, philosophy of mind, theoretical reasoning, and computational research.
 
@@ -39,7 +39,7 @@ The long-term objective is to investigate the possibility of reproducing, preser
 
 ## Research Objectives
 
-Project Neuralogic seeks to investigate the following fundamental questions:
+Project Neuralogicore seeks to investigate the following fundamental questions:
 
 - What is subjective consciousness?
 - How and why does consciousness emerge?
@@ -113,7 +113,7 @@ The classification of a document does not independently establish the validity o
 
 ## Research Methodology
 
-Project Neuralogic employs the following research methods:
+Project Neuralogicore employs the following research methods:
 
 - Theoretical analysis and logical reasoning.
 - Scientific literature review.
@@ -140,7 +140,7 @@ The investigation of consciousness transfer, whole-brain emulation, and digital 
 
 ## Research Ethics
 
-Project Neuralogic respects the life, welfare, dignity, and autonomy of individuals.
+Project Neuralogicore respects the life, welfare, dignity, and autonomy of individuals.
 
 Research must comply with applicable laws and ethical standards.
 
@@ -154,7 +154,7 @@ Scientific discussion, constructive criticism, relevant literature, alternative 
 
 | Field | Information |
 |---|---|
-| Project | Project Neuralogic |
+| Project | Project Neuralogicore |
 | Author | NeuralNexusLab |
 | Organization | NXLabTW |
 | Research Type | Independent Interdisciplinary Research |
@@ -172,6 +172,6 @@ See [LICENSE](./LICENSE) for further information.
 
 ---
 
-**Project Neuralogic · NXLabTW**
+**Project Neuralogicore · NXLabTW**
 
 *Understanding consciousness. Exploring its continuity.*
